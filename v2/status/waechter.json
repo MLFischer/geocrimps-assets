@@ -2,15 +2,17 @@
   "fehler": [
     "Termin verpasst: r014 (SCALE JUMP #02, Termin Di 24.11. 18:07) ist nicht veröffentlicht. Für einen neuen Termin scheduled in v2/reels.json ändern oder Claude Bescheid geben."
   ],
-  "hinweise": [],
+  "hinweise": [
+    "Themenplan reicht nur bis Di 01.12. 18:07; die Produktion legt neue Termine selbst an."
+  ],
   "geprueft": [
     "Instagram-Token gültig (@geocrimps)",
-    "Instagram-Token laut Statusdatei gültig bis 14.01.2027 (noch 50 Tage)",
-    "GH_ADMIN_TOKEN gültig bis 10.01.2027 (noch 46 Tage)",
-    "Puffer: 0 Termin(e) in den nächsten 120 h fertig und erreichbar",
-    "Workflow-Läufe der letzten 26 h: 3, davon fehlgeschlagen: 0"
+    "Instagram-Token laut Statusdatei gültig bis 14.01.2027 (noch 46 Tage)",
+    "GH_ADMIN_TOKEN gültig bis 10.01.2027 (noch 42 Tage)",
+    "Puffer: 1 Termin(e) in den nächsten 120 h fertig und erreichbar",
+    "Workflow-Läufe der letzten 26 h: 6, davon fehlgeschlagen: 0"
   ],
   "fingerprint": "0fed7a77e9b8",
   "issue": 4,
-  "stand": "2026-11-25T02:34:24+00:00"
+  "stand": "2026-11-29T14:24:49+00:00"
 }
