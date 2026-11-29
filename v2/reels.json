@@ -454,7 +454,11 @@
       },
       "hold": false,
       "ablauf": "quiz",
-      "version": "29.11.2026: Fassung 1 nach PRODUKTION.md (Stand 16.11.2026, Kennzahlen-Regeln 5a), Vorlage r003 Fassung 6, Quiz-Chips wie r013 ohne YOUR GUESS: Hook 1 kurz (Granitblock auf Kalk, Kletterer greift die Leiste, Aufklappen Granit und Kalk), Hook 2 ab 1,05 s GRANITE ON LIMESTONE: WHO MOVED THIS BOULDER?, Chips A RIVER / B ICE / C LANDSLIDE mit Rate-Pause, Zug 1 NO GRANITE NEARBY. (Kamerafahrt zurueck in die Weite), Zug 2 REWIND… (Gletscher waechst, traegt den Block zum Granitgebirge), Payoff ICE DID IT. (Chip B), Fazit ICE MELTED. BOULDER STAYED. (Kletterer steigt aus), Musik Des-Dur/B-Moll 87 BPM, Abspann LIKE & FOLLOW, 23,2 s, 28 Woerter; keine Zahl, kein Ortsname im Bild"
+      "version": "29.11.2026: Fassung 1 nach PRODUKTION.md (Stand 16.11.2026, Kennzahlen-Regeln 5a), Vorlage r003 Fassung 6, Quiz-Chips wie r013 ohne YOUR GUESS: Hook 1 kurz (Granitblock auf Kalk, Kletterer greift die Leiste, Aufklappen Granit und Kalk), Hook 2 ab 1,05 s GRANITE ON LIMESTONE: WHO MOVED THIS BOULDER?, Chips A RIVER / B ICE / C LANDSLIDE mit Rate-Pause, Zug 1 NO GRANITE NEARBY. (Kamerafahrt zurueck in die Weite), Zug 2 REWIND… (Gletscher waechst, traegt den Block zum Granitgebirge), Payoff ICE DID IT. (Chip B), Fazit ICE MELTED. BOULDER STAYED. (Kletterer steigt aus), Musik Des-Dur/B-Moll 87 BPM, Abspann LIKE & FOLLOW, 23,2 s, 28 Woerter; keine Zahl, kein Ortsname im Bild",
+      "probe": {
+        "at": "2026-11-29T07:00:33+00:00",
+        "result": "FINISHED"
+      }
     }
   ]
 }
