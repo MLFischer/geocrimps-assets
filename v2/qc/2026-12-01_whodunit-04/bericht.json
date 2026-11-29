@@ -1,0 +1,418 @@
+{
+ "slug": "2026-12-01_whodunit-04",
+ "datei": "2026-12-01_whodunit-04",
+ "dauer_s": 23.200000000000003,
+ "fps": 30,
+ "frames": 696,
+ "mp4_mb": 16.94,
+ "woerter_im_bild": 28,
+ "labels": 0,
+ "woerter_gesamt_mit_labels": 28,
+ "payoff_anteil": 0.671,
+ "loudnorm": {
+  "loudnorm_ziel": -13.5,
+  "tp_grenze": -2.5,
+  "I_LUFS": -13.9,
+  "TP_dBFS": -2.5
+ },
+ "messung": {
+  "I_LUFS": -13.9,
+  "TP_dBFS": -2.5
+ },
+ "toene": {
+  "hook1-anschwellen": [
+   "selbst erzeugt (musik.schwelle)"
+  ],
+  "hook1-griff": [
+   "selbst erzeugt (klang.chalk_slap)"
+  ],
+  "hook1-einschlag": [
+   "selbst erzeugt (klang.sub_hit)"
+  ],
+  "hook1-akkord": [
+   "selbst erzeugt (musik.akzent)"
+  ],
+  "hook1-gestein": [
+   "selbst erzeugt (klang.crunch)"
+  ],
+  "hook1-uebergang": [
+   "selbst erzeugt (whoosh)"
+  ],
+  "musik": [
+   "selbst erzeugt (musik.bass)",
+   "selbst erzeugt (musik.flaeche)",
+   "selbst erzeugt (musik.zupf)"
+  ],
+  "chips": [
+   "selbst erzeugt (musik.zupf)"
+  ],
+  "countdown": [
+   "selbst erzeugt (musik.zupf)"
+  ],
+  "bohrhaken": [
+   "selbst erzeugt (musik.zupf)"
+  ],
+  "kamerafahrt": [
+   "selbst erzeugt (musik.schwelle)",
+   "selbst erzeugt (whoosh)"
+  ],
+  "text1": [
+   "selbst erzeugt (musik.zupf)"
+  ],
+  "zeitreise": [
+   "selbst erzeugt (whoosh)"
+  ],
+  "eis": [
+   "selbst erzeugt (musik.zupf)"
+  ],
+  "block-hebt-sich": [
+   "selbst erzeugt (klang.crunch)"
+  ],
+  "fahrt": [
+   "selbst erzeugt (musik.zupf)"
+  ],
+  "steigerung": [
+   "selbst erzeugt (musik.schwelle)"
+  ],
+  "payoff-einschlag": [
+   "selbst erzeugt (klang.sub_hit)"
+  ],
+  "payoff": [
+   "selbst erzeugt (musik.akzent)"
+  ],
+  "chip": [
+   "selbst erzeugt (musik.zupf)"
+  ],
+  "lichtstreifen": [
+   "selbst erzeugt (musik.schwelle)"
+  ],
+  "fazit": [
+   "selbst erzeugt (musik.zupf)"
+  ],
+  "griff": [
+   "selbst erzeugt (klang.chalk_slap)"
+  ],
+  "klanglogo": [
+   "selbst erzeugt (musik.zupf)"
+  ],
+  "herz": [
+   "selbst erzeugt (musik.zupf)"
+  ]
+ },
+ "metallische_klaenge": [],
+ "puls_mit_hihat": false,
+ "hochton_anteil_ueber_4khz_prozent": 0.386,
+ "spektraler_schwerpunkt_hz": 301.0,
+ "ablauf": "quiz",
+ "ablauf_im_themenplan": "quiz",
+ "ablauf_slot_davor": "offene_frage",
+ "hook1": "CLIMBING / × GEOLOGY",
+ "hook1_bis_s": 0.75,
+ "hook1_in_frame0_anteil": 0.942,
+ "hook1_woerter_extra": 2,
+ "hook_ab_s": 1.05,
+ "hook_bis_s": 6.15,
+ "hook_steht_s": 5.1,
+ "hook_min_s": 3.6,
+ "fragen_min_s": 1.5,
+ "weitere_fragen_stehen_s": [],
+ "cover_t": 1.9,
+ "meta_hook": "GEOCRIMPS · CLIMBING × GEOLOGY",
+ "meta_hook_woerter_extra": 3,
+ "meta_hook_im_cover_anteil": 0.968,
+ "lesezeit_regel": "voll sichtbar >= 0.75 s + 0.35 s je Wort, Aufloesung/Fazit +0.8 s (Deckkraft >= 0.95)",
+ "lesezeiten": [
+  {
+   "text": "WHODUNIT",
+   "ab_s": 1.07,
+   "voll_s": 4.87,
+   "noetig_s": 1.1,
+   "verdauen": false,
+   "ok": true
+  },
+  {
+   "text": "GRANITE ON LIMESTONE:",
+   "ab_s": 1.07,
+   "voll_s": 4.87,
+   "noetig_s": 1.8,
+   "verdauen": false,
+   "ok": true
+  },
+  {
+   "text": "WHO MOVED THIS BOULDER?",
+   "ab_s": 1.07,
+   "voll_s": 4.87,
+   "noetig_s": 2.15,
+   "verdauen": false,
+   "ok": true
+  },
+  {
+   "text": "A RIVER",
+   "ab_s": 3.67,
+   "voll_s": 2.3,
+   "noetig_s": 1.45,
+   "verdauen": false,
+   "ok": true
+  },
+  {
+   "text": "B ICE",
+   "ab_s": 3.97,
+   "voll_s": 2.0,
+   "noetig_s": 1.45,
+   "verdauen": false,
+   "ok": true
+  },
+  {
+   "text": "C LANDSLIDE",
+   "ab_s": 4.27,
+   "voll_s": 1.7,
+   "noetig_s": 1.45,
+   "verdauen": false,
+   "ok": true
+  },
+  {
+   "text": "NO GRANITE NEARBY.",
+   "ab_s": 7.53,
+   "voll_s": 1.9,
+   "noetig_s": 1.8,
+   "verdauen": false,
+   "ok": true
+  },
+  {
+   "text": "REWIND…",
+   "ab_s": 10.07,
+   "voll_s": 1.73,
+   "noetig_s": 1.1,
+   "verdauen": false,
+   "ok": true
+  },
+  {
+   "text": "B ICE",
+   "ab_s": 13.57,
+   "voll_s": 2.67,
+   "noetig_s": 1.45,
+   "verdauen": false,
+   "ok": true
+  },
+  {
+   "text": "ICE DID IT.",
+   "ab_s": 13.57,
+   "voll_s": 2.67,
+   "noetig_s": 2.6,
+   "verdauen": true,
+   "ok": true
+  },
+  {
+   "text": "ICE MELTED. BOULDER STAYED.",
+   "ab_s": 16.97,
+   "voll_s": 3.03,
+   "noetig_s": 2.95,
+   "verdauen": true,
+   "ok": true
+  },
+  {
+   "text": "LIKE & FOLLOW",
+   "ab_s": 20.83,
+   "voll_s": 2.13,
+   "noetig_s": 1.8,
+   "verdauen": false,
+   "ok": true
+  }
+ ],
+ "verdauen": [
+  "ICE DID IT.",
+  "ICE MELTED. BOULDER STAYED."
+ ],
+ "woerter_gemessen": 28,
+ "woerter_laut_meta": 28,
+ "formatrahmen_s": [
+  18.0,
+  24.0
+ ],
+ "thema_ab_max_s": 1.15,
+ "max_woerter": 30,
+ "pruefungen": {
+  "dauer_im_formatrahmen": true,
+  "hook1_klettern_geologie_in_frame_0": true,
+  "hook1_dauer_1_0_bis_1_6_s": true,
+  "hook2_nach_hook1": true,
+  "thema_frage_frueh": true,
+  "meta_hook_im_cover": true,
+  "hook_frage_mindestdauer": true,
+  "weitere_fragen_mindestdauer": true,
+  "lesezeit_je_info": true,
+  "verdauzeit_aufloesung_und_fazit": true,
+  "alle_texte_gemessen": true,
+  "ablauf_wie_im_themenplan": true,
+  "ablauf_anders_als_im_slot_davor": true,
+  "payoff_65_80_prozent": true,
+  "hoechstens_30_woerter": true,
+  "lautheit_-14_+-0.5": true,
+  "true_peak_max_-1": true,
+  "mp4_unter_100_mb": true,
+  "abspann_mit_aufruf": true,
+  "musik_statt_metall": true
+ },
+ "alle_pruefungen_ok": true,
+ "hook_score": {
+  "kriterien": "Klarheit, Kletterbezug, Luecke, Kuerze, Deckung durch den Payoff, Raetsel ohne Vorwissen (je 0-2); mindestens 10/12",
+  "varianten": [
+   {
+    "hook": "GRANITE ON LIMESTONE: WHO MOVED THIS BOULDER?",
+    "punkte": [
+     2,
+     1,
+     2,
+     2,
+     2,
+     2
+    ],
+    "summe": 11,
+    "gewaehlt": true,
+    "anmerkung": "Beide Gesteine als Kontextzeile, Gegenstand Boulder, 7 Woerter; jeder sieht, dass Block und Boden verschieden aussehen, und kann aus drei Verdaechtigen raten; Payoff 'ICE DID IT.' nennt genau den Taeter; Kletterbezug ueber den Kletterer am Block"
+   },
+   {
+    "hook": "THAT BOULDER ISN'T FROM HERE.",
+    "punkte": [
+     1,
+     1,
+     2,
+     2,
+     1,
+     1
+    ],
+    "summe": 8,
+    "gewaehlt": false,
+    "anmerkung": "Behauptung statt Frage, Gesteine fehlen, Payoff muesste erst den Taeter einfuehren"
+   },
+   {
+    "hook": "WHY IS THIS BOULDER THE WRONG ROCK?",
+    "punkte": [
+     1,
+     1,
+     2,
+     2,
+     1,
+     1
+    ],
+    "summe": 8,
+    "gewaehlt": false,
+    "anmerkung": "'wrong rock' ohne Gesteinsnamen unklar; Warum-Frage braucht Fachwissen zum Mitraten"
+   },
+   {
+    "hook": "WHO DROPPED A GRANITE BOULDER ON LIMESTONE?",
+    "punkte": [
+     2,
+     1,
+     2,
+     1,
+     2,
+     2
+    ],
+    "summe": 10,
+    "gewaehlt": false,
+    "anmerkung": "gut, aber 'dropped' legt Fall/Bergsturz nahe und ist mit 7 Woertern ohne Kontextzeile schwerer zu lesen"
+   },
+   {
+    "hook": "YOUR PROJECT IS ON THE WRONG ROCK. WHY?",
+    "punkte": [
+     1,
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "summe": 7,
+    "gewaehlt": false,
+    "anmerkung": "starker Kletterbezug, aber vage, 8 Woerter, kein Raetsel mit sichtbarer Spur"
+   }
+  ]
+ },
+ "faktencheck": [
+  {
+   "aussage": "GRANITE ON LIMESTONE (Block Granit-Signatur, Boden Kalk-Signatur)",
+   "beleg": "v2/faktenbasis/037/sources.md: Definition (anderes Gestein als der Untergrund); Beispiel Pierre-a-Bot, Mont-Blanc-Granit auf jurassischem Kalk (Worsley 2024, web-verifiziert 29.11.2026)",
+   "status": "belegt; allgemeines Beispiel, kein Ortsname im Bild"
+  },
+  {
+   "aussage": "NO GRANITE NEARBY. (Kalkebene, Granitgebirge nur in der Ferne)",
+   "beleg": "sources.md Zeile 1: Erratiker haben eine andere Lithologie als das Anstehende; Transport oft Zehner, teils Hunderte km",
+   "status": "belegt; Entfernung schematisch, keine Zahl"
+  },
+  {
+   "aussage": "Zeitreise: Gletscher waechst, hebt den Block, traegt ihn auf dem Eis zum Granitgebirge",
+   "beleg": "sources.md Zeile 2: Bloecke fallen von den Talflanken auf die Gletscheroberflaeche (supraglazial) und reisen mit dem Fluss",
+   "status": "belegt; schematisch rueckwaerts gezeigt"
+  },
+  {
+   "aussage": "ICE DID IT. (Chip B ICE)",
+   "beleg": "sources.md Zeile 1 (vom Gletscher transportiert)",
+   "status": "belegt"
+  },
+  {
+   "aussage": "ICE MELTED. BOULDER STAYED.",
+   "beleg": "Caption #037 und AntarcticGlaciers.org (sources.md, web-verifiziert 06.08.2026): when the ice melts, the block stays",
+   "status": "belegt"
+  },
+  {
+   "aussage": "Chips A RIVER, C LANDSLIDE",
+   "beleg": "-",
+   "status": "Ablenker ohne eigene Aussage"
+  },
+  {
+   "aussage": "Caption: tens of kilometres, sometimes hundreds; Pierre-a-Bot about 100 km from Mont Blanc granite onto Jura limestone",
+   "beleg": "sources.md Zeile 3 und Zeile vom 29.11.2026 (Worsley 2024)",
+   "status": "belegt"
+  }
+ ],
+ "kennzahlen_bezug": "Kurzbericht 23.11.2026: Skip-Raten weiter 50-71 %, Sehdauer meist 4-8 s, nur WHODUNIT #02 (Raetsel ohne Vorwissen) bricht aus. Deshalb wieder ein WHODUNIT-Raetsel, das man am Bild mitloest (Block und Boden sehen verschieden aus): Frage ab 1,05 s, Chips ab 3,65 s, Rate-Pause endet bei 6,15 s, also innerhalb der typischen 6 s; 23,2 s, zwei Zuege, 28 Woerter.",
+ "logline": "Ein Granitblock auf Kalk kam nicht vom Hang: Gletschereis hat ihn gebracht und beim Schmelzen liegen lassen.",
+ "fassung": "Fassung 1 vom 29.11.2026",
+ "musik": "Des-Dur mit B-Moll-Flaechen, 87 BPM (r014: H-Moll 77 BPM)",
+ "ton_gehoert": false,
+ "ton_hinweis": "Ton nur gemessen (Lautheit -13.9 LUFS, True Peak -2.5 dBTP, Hochton-Anteil 0.386 %, Tonverlauf), nicht angehoert.",
+ "kletterer_reichweite_px": {
+  "start": 0.0,
+  "hang": 0.0,
+  "swing": 0.0,
+  "top": 0.0
+ },
+ "stills_angesehen": [
+  0.0,
+  0.25,
+  0.45,
+  0.6,
+  0.9,
+  1.9,
+  4.65,
+  5.2,
+  5.95,
+  6.0,
+  7.0,
+  7.1,
+  8.8,
+  9.45,
+  10.9,
+  10.95,
+  12.3,
+  12.5,
+  13.2,
+  13.25,
+  14.2,
+  15.0,
+  15.05,
+  16.85,
+  17.0,
+  17.1,
+  19.9,
+  20.0,
+  22.0,
+  22.2
+ ],
+ "abweichungen": [
+  "Neuer Slot 01.12.2026 angelegt (kein freier Slot mehr; fuer Fr 27.11. gab es keinen Slot und kein Reel).",
+  "AntarcticGlaciers.org-Seite in diesem Lauf nicht abrufbar (Abruf nicht freigegeben); ihre Aussagen sind in sources.md am 06.08.2026 web-verifiziert, Titel 'Glacial erratics' per Websuche bestaetigt, Jahr im ersten Kommentar deshalb weggelassen. Worsley (2024) und Wikipedia am 29.11.2026 geoeffnet.",
+  "Ton nur gemessen, nicht angehoert."
+ ]
+}

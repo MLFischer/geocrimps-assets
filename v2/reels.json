@@ -433,6 +433,28 @@
         "at": "2026-11-22T06:59:30+00:00",
         "result": "FINISHED"
       }
+    },
+    {
+      "id": "r015",
+      "slug": "2026-12-01_whodunit-04",
+      "format": "WHODUNIT",
+      "nr": 4,
+      "post_ref": "#037",
+      "thema": "Erratiker: ein Granitblock auf Kalk wurde vom Gletschereis gebracht und blieb beim Schmelzen liegen",
+      "video": "reels/2026-12-01_whodunit-04.mp4",
+      "cover": "reels/2026-12-01_whodunit-04.jpg",
+      "caption": "WHODUNIT #04 · Granite on limestone: who moved this boulder? An animated climber hangs on a granite boulder lying on limestone, the camera pulls back, and time runs backwards until a glacier carries the block home.\n\nA glacial erratic is a boulder made of a different rock than the ground it rests on. Blocks fall onto a glacier from the valley walls or are torn from its bed, then ride with the ice, often tens of kilometres, sometimes hundreds. When the ice melts, the block stays. Pierre-à-Bot near Neuchâtel, for example, is Mont Blanc granite that came to lie on Jura limestone about 100 km away.\n\nSend this to the friend who always asks why one boulder looks nothing like the rest of the crag.\n\nIs there a boulder near you that is clearly the wrong rock?\n\nSource: Worsley (2024), Mercian Geologist. Full sources in the first comment.\n\n#bouldering #climbing #geology #glacier #iceage",
+      "first_comment": "Sources: Worsley, P. (2024): La Pierre-à-bot: a celebrity glacial erratic in the Swiss Jura and the ‘Glacial Theory’ in Britain, Mercian Geologist 21(1) · AntarcticGlaciers.org: Glacial erratics (antarcticglaciers.org) · Wikipedia: Glacial erratic.",
+      "audio_name": "GeoCrimps – WHODUNIT",
+      "scheduled": "2026-12-01T18:07:00+01:00",
+      "status": "ready",
+      "freigabe": {
+        "regel": "stilles OK nach Benachrichtigung, von Markus am 12.10.2026 für die Testphase bestätigt",
+        "am": "2026-10-12"
+      },
+      "hold": false,
+      "ablauf": "quiz",
+      "version": "29.11.2026: Fassung 1 nach PRODUKTION.md (Stand 16.11.2026, Kennzahlen-Regeln 5a), Vorlage r003 Fassung 6, Quiz-Chips wie r013 ohne YOUR GUESS: Hook 1 kurz (Granitblock auf Kalk, Kletterer greift die Leiste, Aufklappen Granit und Kalk), Hook 2 ab 1,05 s GRANITE ON LIMESTONE: WHO MOVED THIS BOULDER?, Chips A RIVER / B ICE / C LANDSLIDE mit Rate-Pause, Zug 1 NO GRANITE NEARBY. (Kamerafahrt zurueck in die Weite), Zug 2 REWIND… (Gletscher waechst, traegt den Block zum Granitgebirge), Payoff ICE DID IT. (Chip B), Fazit ICE MELTED. BOULDER STAYED. (Kletterer steigt aus), Musik Des-Dur/B-Moll 87 BPM, Abspann LIKE & FOLLOW, 23,2 s, 28 Woerter; keine Zahl, kein Ortsname im Bild"
     }
   ]
 }
