@@ -1,2 +1,2 @@
 Aenderung startet .github/workflows/reel-publish.yml (faellige Reels aus v2/reels.json).
-2026-11-20T16:10:15Z Startschuss für r013 (geplante Aufgabe)
+2026-12-01T17:09:04Z Startschuss für r015 (geplante Aufgabe)
