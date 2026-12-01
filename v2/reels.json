@@ -447,7 +447,7 @@
       "first_comment": "Sources: Worsley, P. (2024): La Pierre-à-bot: a celebrity glacial erratic in the Swiss Jura and the ‘Glacial Theory’ in Britain, Mercian Geologist 21(1) · AntarcticGlaciers.org: Glacial erratics (antarcticglaciers.org) · Wikipedia: Glacial erratic.",
       "audio_name": "GeoCrimps – WHODUNIT",
       "scheduled": "2026-12-01T18:07:00+01:00",
-      "status": "ready",
+      "status": "published",
       "freigabe": {
         "regel": "stilles OK nach Benachrichtigung, von Markus am 12.10.2026 für die Testphase bestätigt",
         "am": "2026-10-12"
@@ -458,7 +458,11 @@
       "probe": {
         "at": "2026-11-29T07:00:33+00:00",
         "result": "FINISHED"
-      }
+      },
+      "media_id": "18161415328517518",
+      "permalink": "https://www.instagram.com/reel/Dgae4z_RMAv/",
+      "published_at": "2026-12-01T17:09:57+0000",
+      "first_comment_posted": true
     }
   ]
 }
