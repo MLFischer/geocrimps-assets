@@ -463,6 +463,28 @@
       "permalink": "https://www.instagram.com/reel/Dgae4z_RMAv/",
       "published_at": "2026-12-01T17:09:57+0000",
       "first_comment_posted": true
+    },
+    {
+      "id": "r016",
+      "slug": "2026-12-04_mythorrock-04",
+      "format": "MYTH OR ROCK",
+      "nr": 4,
+      "post_ref": "#044",
+      "thema": "Frostsprengung: nicht die kaelteste Nacht sprengt am meisten, sondern maessiger Frost; tiefe Kaelte stoppt das Wasser, das das Eis naehrt",
+      "video": "reels/2026-12-04_mythorrock-04.mp4",
+      "cover": "reels/2026-12-04_mythorrock-04.jpg",
+      "caption": "MYTH OR ROCK #04 · Frosty crag: when does it crack most? An animated climber on a frozen limestone wall, a cut through the crack behind the flake, and a thermometer without numbers.\n\nOne way frost breaks rock is ice segregation: unfrozen water creeps through the rock towards ice already sitting in pores and cracks, and the ice keeps growing and pushes outwards. It works best in a band of temperatures below zero, the frost cracking window, which depends on the rock: about −3 to −6 °C in a weak sandstone, as low as −15 to −5 °C in strong rock. Colder isn't automatically worse: models show frozen rock lets far less water through as it gets colder, so the ice runs out of supply. Whether many short freeze–thaw swings or long freezes do more damage is still debated.\n\nSend this to the friend who blames every new crack at the crag on the coldest night of the year.\n\nHave you seen your local crag change over one winter?\n\nSource: Mayer et al. (2024), The Cryosphere. Full sources in the first comment.\n\n#climbing #bouldering #geology #frost #weathering",
+      "first_comment": "Sources: Mayer, T., Deprez, M., Schröer, L., Cnudde, V. & Draebing, D. (2024): Quantifying frost-weathering-induced damage in alpine rocks, The Cryosphere 18 · Rempel, A. W., Marshall, J. A. & Roering, J. J. (2016): Modeling relative frost weathering rates at geomorphic scales, Earth and Planetary Science Letters 453.",
+      "audio_name": "GeoCrimps – MYTH OR ROCK",
+      "scheduled": "2026-12-04T17:07:00+01:00",
+      "status": "ready",
+      "freigabe": {
+        "regel": "stilles OK nach Benachrichtigung, von Markus am 12.10.2026 für die Testphase bestätigt",
+        "am": "2026-10-12"
+      },
+      "hold": false,
+      "ablauf": "offene_frage",
+      "version": "02.12.2026: Fassung 1 nach PRODUKTION.md (Stand 16.11.2026, Kennzahlen-Regeln 5a), Vorlage r003 Fassung 6: Hook 1 kurz (Kalkwand im Schnee, Kletterer greift die Schuppe, Aufklappen Kalk, Thermometer ohne Zahlen), Hook 2 ab 1,05 s FROSTY CRAG: WHEN DOES IT CRACK MOST?, Zug 1 WATER FEEDS THE ICE. (Zoom auf den Riss, Isolinien-Welle, Profilschnitt: Tropfen wandern ins Eis, Riss laeuft tiefer), Zug 2 BUT DEEP COLD STOPS IT. (Thermometer faellt, Tropfen erstarren, Reif), Callback THE COLDEST NIGHT? mit Stempel MYTH (Payoff), Kamerafahrt zurueck, Aufloesung MODERATE FROST. (Bereich knapp unter null leuchtet, Kletterer zieht hoeher), Musik G-Moll/B-Dur 80 BPM, Abspann LIKE & FOLLOW, 21,95 s, 28 Woerter; keine Zahl im Bild"
     }
   ]
 }

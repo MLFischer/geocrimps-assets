@@ -156,6 +156,17 @@
       "vor_produktion": "kein Ortsname und keine Zahl im Bild; Transportweite nur 'tens of kilometres, sometimes hundreds'",
       "reel": "r015",
       "angelegt": "29.11.2026: kein freier Slot mehr, neuer Slot im Rhythmus angelegt (Dienstag = Geschichte; fuer Freitag 27.11. war kein Slot angelegt, der Termin ist vorbei). Rotation: nach SCALE JUMP am 24.11. WHODUNIT (Zyklus WHODUNIT/REWIND/SCALE JUMP/WHODUNIT); Ablauf quiz, weil der Slot davor offene_frage hat. #061 weiter nicht pruefbar (Befund vom 29.08. nicht im Repo). Thema #037 aus der Themenbibliothek nach Kennzahlen-Regel 5a: Raetsel ohne Vorwissen 2 (jeder sieht, dass Block und Boden verschieden sind, und kann den Taeter raten), sichtbare Verwandlung 2 (Gletscher waechst und traegt den Block), Kletterbezug 2 (Erratiker als Boulder), Hook-Luecke 2, Formatpassung 2 (WHODUNIT mit drei Verdaechtigen), Beleglage 2."
+    },
+    {
+      "termin": "2026-12-04T17:07:00+01:00",
+      "format": "MYTH OR ROCK",
+      "ablauf": "offene_frage",
+      "post": "#044",
+      "thema": "Frostsprengung: nicht die kaelteste Nacht sprengt am meisten, sondern maessiger Frost (Frost-Cracking-Fenster); tiefe Kaelte stoppt das Wasser, das das Eis naehrt",
+      "hook": "FROSTY CRAG: WHEN DOES IT CRACK MOST?",
+      "vor_produktion": "keine Zahl im Bild; kein Fenster als eine Zahl; keine Aussage, wann Griffe ausbrechen; Zyklen-Frage offen lassen",
+      "reel": "r016",
+      "angelegt": "02.12.2026: kein freier Slot mehr, neuer Slot im Rhythmus angelegt (Freitag = Kurzformat; nach HOLD ID am 20.11. MYTH OR ROCK; Ablauf offene_frage, weil der Slot davor quiz hat). Thema #044 aus der Themenbibliothek nach Kennzahlen-Regel 5a: Raetsel ohne Vorwissen 2 (jeder hat eine Meinung, welche Frostnacht den Fels mehr sprengt, und tippt auf die kaelteste), sichtbare Verwandlung 2 (Eis waechst im Riss, Thermometer faellt, Wasser erstarrt), Kletterbezug 1, Hook-Luecke 2, Formatpassung 2 (Mythos 'je kaelter, desto mehr'), Beleglage 2 (Mayer et al. 2024, Rempel et al. 2016)."
     }
   ],
   "danach": "Weitere Termine im selben Rhythmus anlegen, jeweils mit \"ablauf\" (quiz, offene_frage, erklaerkette; nie derselbe wie im Slot davor), und Themen aus v2/faktenbasis/Themenbibliothek.md nach Reel-Potenzial-Score waehlen (je 0-2: sichtbare Verwandlung, Kletterbezug, Hook-Luecke, Formatpassung, Beleglage). #053 und #054 erst nach Korrektur ihrer Befunde. #047 (Duenen) ist als Thema moeglich, aber ohne Fischgraetenschichtung im Bild (Befund des V1-Titelbilds, wird dort nicht korrigiert). Vorgemerkt (11.11.2026): #061 (Schuhgummi) fuer den naechsten Geschichte-Slot, sobald der Befund vom 29.08. geklaert ist; sonst ein anderes Thema."
