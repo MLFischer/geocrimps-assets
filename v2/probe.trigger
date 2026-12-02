@@ -1,2 +1,2 @@
 Aenderung startet .github/workflows/reel-probe.yml (Probelauf ohne Veroeffentlichung).
-2026-11-29 Probelauf r015 WHODUNIT #04
+Probelauf r016 2026-12-02T07:00:12Z
