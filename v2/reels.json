@@ -484,7 +484,11 @@
       },
       "hold": false,
       "ablauf": "offene_frage",
-      "version": "02.12.2026: Fassung 1 nach PRODUKTION.md (Stand 16.11.2026, Kennzahlen-Regeln 5a), Vorlage r003 Fassung 6: Hook 1 kurz (Kalkwand im Schnee, Kletterer greift die Schuppe, Aufklappen Kalk, Thermometer ohne Zahlen), Hook 2 ab 1,05 s FROSTY CRAG: WHEN DOES IT CRACK MOST?, Zug 1 WATER FEEDS THE ICE. (Zoom auf den Riss, Isolinien-Welle, Profilschnitt: Tropfen wandern ins Eis, Riss laeuft tiefer), Zug 2 BUT DEEP COLD STOPS IT. (Thermometer faellt, Tropfen erstarren, Reif), Callback THE COLDEST NIGHT? mit Stempel MYTH (Payoff), Kamerafahrt zurueck, Aufloesung MODERATE FROST. (Bereich knapp unter null leuchtet, Kletterer zieht hoeher), Musik G-Moll/B-Dur 80 BPM, Abspann LIKE & FOLLOW, 21,95 s, 28 Woerter; keine Zahl im Bild"
+      "version": "02.12.2026: Fassung 1 nach PRODUKTION.md (Stand 16.11.2026, Kennzahlen-Regeln 5a), Vorlage r003 Fassung 6: Hook 1 kurz (Kalkwand im Schnee, Kletterer greift die Schuppe, Aufklappen Kalk, Thermometer ohne Zahlen), Hook 2 ab 1,05 s FROSTY CRAG: WHEN DOES IT CRACK MOST?, Zug 1 WATER FEEDS THE ICE. (Zoom auf den Riss, Isolinien-Welle, Profilschnitt: Tropfen wandern ins Eis, Riss laeuft tiefer), Zug 2 BUT DEEP COLD STOPS IT. (Thermometer faellt, Tropfen erstarren, Reif), Callback THE COLDEST NIGHT? mit Stempel MYTH (Payoff), Kamerafahrt zurueck, Aufloesung MODERATE FROST. (Bereich knapp unter null leuchtet, Kletterer zieht hoeher), Musik G-Moll/B-Dur 80 BPM, Abspann LIKE & FOLLOW, 21,95 s, 28 Woerter; keine Zahl im Bild",
+      "probe": {
+        "at": "2026-12-02T07:01:07+00:00",
+        "result": "FINISHED"
+      }
     }
   ]
 }
