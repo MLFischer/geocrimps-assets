@@ -1,16 +1,16 @@
 {
-  "fehler": [],
-  "hinweise": [
-    "Themenplan reicht nur bis Fr 04.12. 17:07; die Produktion legt neue Termine selbst an."
+  "fehler": [
+    "Termin verpasst: r016 (MYTH OR ROCK #04, Termin Fr 04.12. 17:07) ist nicht veröffentlicht. Für einen neuen Termin scheduled in v2/reels.json ändern oder Claude Bescheid geben."
   ],
+  "hinweise": [],
   "geprueft": [
     "Instagram-Token gültig (@geocrimps)",
-    "Instagram-Token laut Statusdatei gültig bis 30.01.2027 (noch 59 Tage)",
-    "GH_ADMIN_TOKEN gültig bis 10.01.2027 (noch 39 Tage)",
-    "Puffer: 1 Termin(e) in den nächsten 120 h fertig und erreichbar",
-    "Workflow-Läufe der letzten 26 h: 13, davon fehlgeschlagen: 0"
+    "Instagram-Token laut Statusdatei gültig bis 30.01.2027 (noch 57 Tage)",
+    "GH_ADMIN_TOKEN gültig bis 10.01.2027 (noch 36 Tage)",
+    "Puffer: 0 Termin(e) in den nächsten 120 h fertig und erreichbar",
+    "Workflow-Läufe der letzten 26 h: 3, davon fehlgeschlagen: 0"
   ],
-  "fingerprint": "",
-  "issue": null,
-  "stand": "2026-12-02T15:10:13+00:00"
+  "fingerprint": "8ffe4cdea21c",
+  "issue": 5,
+  "stand": "2026-12-05T01:03:18+00:00"
 }
