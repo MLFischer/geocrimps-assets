@@ -1,16 +1,16 @@
 {
   "fehler": [
-    "Termin verpasst: r016 (MYTH OR ROCK #04, Termin Fr 04.12. 17:07) ist nicht veröffentlicht. Für einen neuen Termin scheduled in v2/reels.json ändern oder Claude Bescheid geben."
+    "GH_ADMIN_TOKEN läuft am 10.01.2027 ab. Bitte auf GitHub einen neuen fine-grained Token nur für geocrimps-assets mit Schreibrecht auf Secrets anlegen und als Secret GH_ADMIN_TOKEN speichern; sonst endet danach die Token-Erneuerung."
   ],
   "hinweise": [],
   "geprueft": [
     "Instagram-Token gültig (@geocrimps)",
-    "Instagram-Token laut Statusdatei gültig bis 30.01.2027 (noch 57 Tage)",
-    "GH_ADMIN_TOKEN gültig bis 10.01.2027 (noch 36 Tage)",
+    "Instagram-Token laut Statusdatei gültig bis 30.01.2027 (noch 50 Tage)",
+    "GH_ADMIN_TOKEN gültig bis 10.01.2027 (noch 29 Tage)",
     "Puffer: 0 Termin(e) in den nächsten 120 h fertig und erreichbar",
-    "Workflow-Läufe der letzten 26 h: 3, davon fehlgeschlagen: 0"
+    "Workflow-Läufe der letzten 26 h: 2, davon fehlgeschlagen: 0"
   ],
-  "fingerprint": "8ffe4cdea21c",
+  "fingerprint": "77e6f39d081a",
   "issue": 5,
-  "stand": "2026-12-05T01:03:18+00:00"
+  "stand": "2026-12-11T22:09:32+00:00"
 }
